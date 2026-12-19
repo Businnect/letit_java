@@ -18,14 +18,7 @@ For detailed information on the underlying REST API, endpoints, and authenticati
 
 ## Installation
 
-Build it once with Maven:
-
-```bash
-git clone https://github.com/Businnect/letit_java.git
-cd letit_java && mvn install
-```
-
-Then add it to your `pom.xml`:
+Add it from Maven Central to your `pom.xml`:
 
 ```xml
 <dependency>
